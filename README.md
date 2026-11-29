@@ -1,8 +1,8 @@
 # Intelligent Applicant Tracking Assistant
 
-Reconstructed from the code screenshots and text in Appendix B (pages 35–41) of the supplied B.Tech minor project report.
+B.Tech final-year project (JNTUH, 2025). A Flask web app that screens resumes using TF-IDF features and a Logistic Regression model. Upload a PDF or DOCX resume and get a score, extracted skills, estimated years of experience, word count and a selected / not-selected label.
 
-## Features shown in the report's implementation
+## Features 
 - Upload PDF and DOCX resumes through a Flask interface
 - Extract resume text with PDFPlumber and python-docx
 - Extract skills from a predefined skills database
